@@ -1,0 +1,13 @@
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.out
+*.vvp
+*.log
+*.bak
+*.swp
+sim_build/
+__pycache__/
+.DS_Store
+Thumbs.db
