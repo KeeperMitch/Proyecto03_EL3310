@@ -20,6 +20,22 @@ Diseño de Sistemas Digitales — EL-3310
   <br>
 </p>
 
+
+## Video de simulaciones
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=aQob-emWiKQ">
+    <img src="https://img.youtube.com/vi/aQob-emWiKQ/0.jpg"
+         alt="Video de simulaciones del procesador RV32I"
+         width="650">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Haz clic en la imagen para reproducir el video de simulaciones.</strong>
+</p>
+
+---
+
 ---
 
 
