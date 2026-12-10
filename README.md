@@ -5,6 +5,24 @@
 Escuela de Ingeniería Electrónica  
 Diseño de Sistemas Digitales — EL-3310
 
+
+## Video explicativo del proyecto
+<p align="center">
+  <a href="https://youtu.be/kpt4JtgL04M">
+    <img src="https://img.youtube.com/vi/kpt4JtgL04M/0.jpg"
+         alt="Video explicativo del procesador RV32I"
+         width="650">
+  </a>
+</p>
+
+<p align="center">
+  <strong>Haz clic en la imagen para reproducir el video.</strong>
+  <br>
+</p>
+
+---
+
+
 ## 1. Descripción del proyecto
 
 El proyecto consiste en el diseño, implementación y verificación de un procesador RISC-V de 32 bits, basado en el conjunto de instrucciones RV32I y desarrollado en SystemVerilog.
@@ -750,15 +768,9 @@ En Windows se recomienda utilizar los comandos directos de Icarus Verilog para l
 
 ---
 
-## 8. Video explicativo y conclusiones
+## 8. Conclusiones
 
-### 8.1 Video explicativo
-
-El video presenta la arquitectura del procesador, las conexiones entre los módulos RTL, los mecanismos de resolución de riesgos y una demostración de las simulaciones realizadas.
-
-**Enlace al video:** Pendiente de incorporar.
-
-### 8.2 Conclusiones
+### 8.1 Conclusiones
 
 Se implementó un procesador RISC-V de 32 bits con una arquitectura multiciclo segmentada de cinco etapas, incorporando mecanismos de adelantamiento, detección de riesgos y predicción estática de saltos.
 
@@ -768,7 +780,7 @@ Las seis pruebas unitarias y las dos pruebas integrales finalizaron con resultad
 
 Como posibles mejoras futuras se considera incorporar un predictor dinámico de saltos, ampliar la cobertura de verificación e implementar el diseño sobre una FPGA.
 
-### 8.3 Referencias
+### 8.2 Referencias
 
 - Patterson, D. A. y Hennessy, J. L. Computer Organization and Design: RISC-V Edition.
 - The RISC-V Instruction Set Manual, Volume I: Unprivileged ISA.
