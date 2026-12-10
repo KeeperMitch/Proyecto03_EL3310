@@ -595,47 +595,7 @@ Flushes=10 (expected 10)
 
 Los contadores alcanzan exactamente los valores esperados, confirmando que el procesador responde correctamente ante los riesgos incluidos en el programa.
 
-### 6.4 Análisis de señales
-
-Además de los resultados generales, se pueden observar las señales internas del procesador mediante GTKWave para analizar cómo se resuelve cada riesgo.
-
-#### Forwarding
-
-<p align="center">
-  <img src="docs/waveforms/forwarding.png" alt="Forma de onda de las señales de forwarding" width="1000">
-</p>
-
-<p align="center">
-  <em>Figura 14. Selección de operandos mediante forwarding.</em>
-</p>
-
-Las señales de selección permiten identificar cuándo un operando proviene de EX/MEM o MEM/WB en lugar del banco de registros.
-
-#### Stall
-
-<p align="center">
-  <img src="docs/waveforms/stall.png" alt="Forma de onda de un stall load-use" width="1000">
-</p>
-
-<p align="center">
-  <em>Figura 15. Detención del PC e IF/ID durante un riesgo load-use.</em>
-</p>
-
-Durante el stall se espera que el PC y el registro IF/ID mantengan su contenido mientras se introduce una burbuja en ID/EX.
-
-#### Flush
-
-<p align="center">
-  <img src="docs/waveforms/flush.png" alt="Forma de onda de recuperación ante una predicción incorrecta" width="1000">
-</p>
-
-<p align="center">
-  <em>Figura 16. Activación del flush y redirección del PC.</em>
-</p>
-
-Cuando se activa `mispredict`, las señales de flush deben descartar las instrucciones especulativas y permitir que el PC continúe desde la dirección correcta.
-
-### 6.5 Comparación de resultados
+### 6.4 Comparación de resultados
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ad9829f3-be44-4256-a965-0934ed6c2e3f" alt="Comparación entre la prueba integral y la prueba de estrés" width="700">
